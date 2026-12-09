@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="birinciProje/birinciProje.vcxproj" Id="6de64ca4-25a1-45a0-8e25-0b2a19c03e15" />
+  <Project Path="IlkPencere/IlkPencere.vcxproj" Id="7a929573-89c8-47f3-ba65-eb1d378c398e" />
+</Solution>
