@@ -17,6 +17,7 @@ public:
 	void tusaBasFonksiyonuEkle(KlavyeFonksiyonu yeniFonksiyon);
 	void tusaBirakFonksiyonuEkle(KlavyeFonksiyonu yeniFonksiyon);
 	void fareHareketFonksiyonuEkle(FareHareketFonksiyonu yeniFonksiyon);
+	void fareTiklamaFonksiyonuEkle(FareTiklamaFonksiyonu yeniFonksiyon);
 
 
 
@@ -25,7 +26,7 @@ private:
 	KlavyeFonksiyonListesi m_tusaBirakFonksiyonlari;
 
 	FareHareketFonksiyonListesi m_fareHareketFonksiyonlari;
-
+	FareTiklamaFonksiyonListesi m_fareTiklamaFonksiyonlari;
 	sf::RenderWindow m_pencere;
 
 };

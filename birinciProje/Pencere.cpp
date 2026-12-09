@@ -66,5 +66,8 @@ void Pencere::fareHareketFonksiyonuEkle(FareHareketFonksiyonu yeniFonksiyon)
 {
 	m_fareHareketFonksiyonlari.push_back(yeniFonksiyon);
 }
-
+void Pencere::fareTiklamaFonksiyonuEkle(FareTiklamaFonksiyonu yeniFonksiyon)
+{
+	m_fareTiklamaFonksiyonlari.push_back(yeniFonksiyon);
+}
 
