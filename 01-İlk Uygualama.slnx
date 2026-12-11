@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Baslangic/Baslangic.vcxproj" Id="3c5a5f36-6215-4840-bd25-0d57f7c36c99" />
   <Project Path="birinciProje/birinciProje.vcxproj" Id="6de64ca4-25a1-45a0-8e25-0b2a19c03e15" />
   <Project Path="IlkPencere/IlkPencere.vcxproj" Id="7a929573-89c8-47f3-ba65-eb1d378c398e" />
   <Project Path="UygulamaSinifi/UygulamaSinifi.vcxproj" Id="66376866-9c0b-4552-b252-884fa15179e1" />

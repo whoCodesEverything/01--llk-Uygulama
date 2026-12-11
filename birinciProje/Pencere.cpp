@@ -44,7 +44,8 @@ bool Pencere::pencereAcikmi()
 
 void Pencere::temizle()
 {
-	m_pencere.clear();
+	//m_pencere.clear();
+	m_pencere.clear(sf::Color::White);
 }
 
 void Pencere::goster()
