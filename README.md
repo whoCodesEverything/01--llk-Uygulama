@@ -1,4 +1,4 @@
-# SFML 2D Şekil Çizimi ve Klavye / Fare Etkileşimi
+# SFML 2D Şekil Çizimi ve Klavye / Mouse Etkileşimi
 
 C++ ve SFML kütüphanesi kullanılarak geliştirilen, 2D geometrik şekillerin (daire ve dörtgen) çizdirildiği ve klavye ile fare olayları (`sf::Event`) üzerinden hareket ettirildiği uygulama.
 
